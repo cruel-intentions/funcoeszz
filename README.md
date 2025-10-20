@@ -94,3 +94,18 @@ TÁ FUNCIONANDO
 ```
 
 **Desenvolvedor:** Para instruções sobre como construir esta imagem, ou como rodar outro tipo de comandos dentro do contêiner, [veja esta wiki](https://github.com/funcoeszz/funcoeszz/wiki/Docker)
+
+
+## Execução via Nix
+
+```
+$ nix run github:funcoeszz/funcoeszz#horariodeverao
+16/10/2016
+19/02/2017
+
+$ nix run github:funcoeszz/funcoeszz#senha -- 30
+pipj74x30fEbzbx0rcPEwukL2WKjCA
+
+$ nix run github:funcoeszz/funcoeszz#maiusculas -- tá funcionando
+TÁ FUNCIONANDO
+```
